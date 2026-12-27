@@ -1,10 +1,10 @@
 {
- "version": "v1.0",
- "date": "2026-12-26",
+ "version": "v1.1",
+ "date": "2026-12-28",
  "game": "SD Gundam - Gashapon Wars (Japan) / SD9JAF Rev 0 / Wii (ISO)",
- "asset": "SD_Gundam_Gashapon_Wars_Wii_KO_v1.0.xdelta",
- "asset_size": 338783282,
- "asset_sha256": "9cb4166549b6afc0d813aa8a069b9b5c8b606d1a1a5319d2b0a5f100f16e104a",
+ "asset": "SD_Gundam_Gashapon_Wars_Wii_KO_v1.1.xdelta",
+ "asset_size": 338783283,
+ "asset_sha256": "c69db6bcf6bba132a11ef63f06735fbd8c90bdc8efd03e6ad1381ab104a2c8ed",
  "xdelta_options": "xdelta3 -e -0 -S none (no compression, no secondary compression)",
  "source_iso_size": 4699979776,
  "source_iso_md5": "17440f1f75aa987b8ab0eec67e6e121d",
@@ -13,8 +13,8 @@
  "source_iso_crc32": "580bf102",
  "source_rvz_md5": "d630fa0522e2d2d44f80dcad24fcdaba",
  "output_iso_size": 4699979776,
- "output_iso_md5": "860a53e196e8561bf0547add9780f0d6",
- "output_iso_sha1": "691c2904b2578abeb1dcf441f3fe3feccdc8ed69",
- "output_iso_sha256": "ebf687b96596a36ffc4a13eb3a76affa0bf88f89d62f0051f03d139c77697443",
- "output_iso_crc32": "73a746f3"
+ "output_iso_md5": "87278bb0e30866f515443a32a2ffa560",
+ "output_iso_sha1": "109c21f4dc2895e4555d5efd198163848e87fa51",
+ "output_iso_sha256": "b3f70e4e6a2f14f7d51f53eb3b92dc5a18a01a845f1b81cf06a1bafccc9580b8",
+ "output_iso_crc32": "faa67343"
 }

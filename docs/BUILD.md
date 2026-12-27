@@ -19,5 +19,5 @@
 5. `chkimg.py`로 되넣은 그림을, 별도 점검으로 대사 폭과 빠진 글자를 확인합니다.
 
 ```bash
-xdelta3 -e -0 -S none -B 268435456 -s original.iso korean.iso SD_Gundam_Gashapon_Wars_Wii_KO_v1.0.xdelta
+xdelta3 -e -0 -S none -B 268435456 -s original.iso korean.iso SD_Gundam_Gashapon_Wars_Wii_KO_v1.1.xdelta
 ```
